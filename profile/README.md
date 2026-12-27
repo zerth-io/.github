@@ -17,7 +17,7 @@
   <p><em>Never trust. Always verify.</em></p>
 
   <p>
-    <a href="https://github.com/zerth-io/zerth/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
     <a href="#project-status"><img src="https://img.shields.io/badge/Status-Early%20Development-orange.svg" alt="Status: Early Development" /></a>
     <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Built%20with-Rust-informational.svg" alt="Built with Rust" /></a>
   </p>
@@ -28,7 +28,7 @@
 
 ## About Zerth
 
-**[Zerth](https://github.com/zerth-io/zerth)** is a standalone, open-source **Zero Trust Gateway** built in **Rust**, designed to secure both **L4** and **L7** traffic.
+**[Zerth](https://zerth.io)** is a standalone, open-source **Zero Trust Gateway** built in **Rust**, designed to secure both **L4** and **L7** traffic.
 
 Modern applications communicate across distributed environments, microservices, and cloud infrastructure. Our mission is to make Zero Trust security accessible, transparent, and practical — securing every request whether it originates outside the network (North–South) or from another internal service (East–West).
 
@@ -66,14 +66,12 @@ flowchart LR
 > [!NOTE]
 > **🚧 Early Development:** Zerth's architecture and MVP scope are actively being refined. Zerth is not yet production-ready.
 
-Track progress or join design discussions in [GitHub Issues](https://github.com/zerth-io/zerth/issues).
+## Contact
 
-## Getting Started & Contributing
-
-- 📖 **[The Zerth Gateway Handbook](https://github.com/zerth-io/zerth/blob/main/docs/handbook/README.md)** — Zero-assumption guide to Zerth's cryptography, TLS/SNI & mTLS, Proof-of-Possession protocols, Kubernetes workload identity, and gateway architecture.
-- 🧪 **[Local Development & mTLS Testing Guide](https://github.com/zerth-io/zerth/blob/main/docs/local-testing.md)** — Run and test Zerth locally with ephemeral dev certificates and a local mTLS upstream.
-- 🤝 **[Contributing Guide](https://github.com/zerth-io/zerth/blob/main/CONTRIBUTING.md)** & **[Code of Conduct](https://github.com/zerth-io/zerth/blob/main/CODE_OF_CONDUCT.md)** — Contributions of all kinds are welcome, from architecture feedback and docs to Rust implementation. All contributions are licensed under the [MIT License](https://github.com/zerth-io/zerth/blob/main/LICENSE).
-- 🛡️ **Security** — Please do not report security vulnerabilities through public GitHub issues. See [SECURITY.md](https://github.com/zerth-io/zerth/blob/main/SECURITY.md) for private reporting and coordinated disclosure instructions.
+- 🌐 **Website:** [zerth.io](https://zerth.io)
+- 💬 **Questions and feedback:** [hello@zerth.io](mailto:hello@zerth.io)
+- 🛡️ **Security:** Please report vulnerabilities privately to [security@zerth.io](mailto:security@zerth.io), never in a public GitHub issue.
+- 🤝 **Conduct:** [conduct@zerth.io](mailto:conduct@zerth.io)
 
 ---
 
